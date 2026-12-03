@@ -1,0 +1,21 @@
+{
+    "workspace_id": "ws_aceac92a",
+    "workspace_name": "Chronotype Learning",
+    "created_at": "2026-11-24T10:23:20.946378+00:00",
+    "resources": [
+        {
+            "workspace_id": "ws_aceac92a",
+            "resource_type": "pdf",
+            "title": "chronotype.pdf",
+            "source_id": "chronotype",
+            "created_at": "2026-11-24T10:23:49.769458+00:00"
+        },
+        {
+            "workspace_id": "ws_aceac92a",
+            "resource_type": "youtube_video",
+            "title": "video-4Vz6L8B73i4",
+            "source_id": "4Vz6L8B73i4",
+            "created_at": "2026-11-24T10:27:43.491072+00:00"
+        }
+    ]
+}

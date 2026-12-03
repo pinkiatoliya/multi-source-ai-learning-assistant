@@ -1,0 +1,21 @@
+{
+    "workspace_id": "ws_0c717606",
+    "workspace_name": "RAG Learning",
+    "created_at": "2026-11-24T07:22:09.360634+00:00",
+    "resources": [
+        {
+            "workspace_id": "ws_0c717606",
+            "resource_type": "pdf",
+            "title": "RAG_Learning.pdf",
+            "source_id": "RAG_Learning",
+            "created_at": "2026-11-24T07:24:41.388334+00:00"
+        },
+        {
+            "workspace_id": "ws_0c717606",
+            "resource_type": "youtube_video",
+            "title": "video-v0ynfDPpe4E",
+            "source_id": "v0ynfDPpe4E",
+            "created_at": "2026-11-24T10:24:33.407272+00:00"
+        }
+    ]
+}

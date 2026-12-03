@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#root {
+  height: 100vh;
+}
+
+.workspace-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.workspace-sidebar {
+  width: 280px;
+  border-right: 1px solid #e5e7eb;
+  padding: 16px;
+}
+
+.viewer-panel {
+  flex: 1;
+  padding: 16px;
+}
+
+.chat-panel {
+  width: 400px;
+  border-left: 1px solid #e5e7eb;
+  padding: 16px;
+}
